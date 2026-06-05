@@ -12,7 +12,7 @@ app.use(express.json());
 app.use(express.static("public"));
 
 const client = new OpenAI({
-    apiKey: process.env.OPENAI_API_KEY
+    apiKey: process.env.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
 });
 
 app.post("/chat", async (req, res) => {
